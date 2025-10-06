@@ -1,0 +1,32 @@
+/*
+ * Custom CSS Styles for Jonnalagadda Sunayana's Portfolio
+ *
+ * NOTE: The majority of the site's design (colors, spacing, layout)
+ * is managed by Tailwind CSS utility classes within the HTML.
+ */
+
+/* * 1. Base Styles & Typography 
+ * The Inter font is imported here and applied to the body.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Background and color match the default Tailwind settings for consistency */
+    background-color: #ffffff; 
+    color: #1f2937; 
+}
+
+/* * 2. Utility Styles 
+ */
+
+/* Custom scroll behavior for smooth in-page navigation (e.g., clicking on navbar links) */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Professional border style for main content cards (e.g., Internships section) */
+.professional-card {
+    /* Accent color border, complementing Tailwind classes in the HTML structure */
+    border-left: 4px solid #06b6d4; 
+}
